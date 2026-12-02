@@ -6,7 +6,7 @@
   <title>Learn JavaScript for Free: Basics and the Best Free JavaScript Courses</title>
   <meta name="description" content="Learn JavaScript from zero: console.log, variables, loops and functions with examples, plus the best free JavaScript courses from MDN, javascript.info and more.">
   <link rel="canonical" href="https://rafee885.github.io/learncode-hub/javascript/">
-  <meta name="theme-color" content="#3b5bdb">
+  <meta name="theme-color" content="#5b4cf0">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="LearnCode Hub">
@@ -18,21 +18,28 @@
   <meta name="twitter:image" content="https://rafee885.github.io/learncode-hub/og-image.png">
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LearnCode Hub","item":"https://rafee885.github.io/learncode-hub/"},{"@type":"ListItem","position":2,"name":"Learn JavaScript","item":"https://rafee885.github.io/learncode-hub/javascript/"}]}</script>
   <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Are Java and JavaScript the same?","acceptedAnswer":{"@type":"Answer","text":"No. They are different languages with similar names. JavaScript runs in web browsers and on servers with Node.js, while Java is used for Android, large business systems and many university courses."}},{"@type":"Question","name":"Do I need to learn HTML and CSS before JavaScript?","acceptedAnswer":{"@type":"Answer","text":"It helps. HTML and CSS take a short time to learn, and JavaScript is most fun when you can change a real web page with it. The Odin Project teaches all three in order."}},{"@type":"Question","name":"What is the best free JavaScript course?","acceptedAnswer":{"@type":"Answer","text":"The Modern JavaScript Tutorial at javascript.info is a complete course with tasks after each chapter. The MDN JavaScript Guide is the reference professionals use every day."}}]}</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a href="../" class="logo">&lt;/&gt; LearnCode Hub</a>
-      <nav>
+      <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+      <nav aria-label="Main">
         <a href="#basics">Basics</a>
         <a href="#courses">Courses</a>
-        <a href="#faq">FAQ</a>
+        <a href="../challenges/">Challenges</a>
+        <a href="../quiz/">Quiz</a>
+        <a href="../projects/">Projects</a>
+        <a href="../#about">About</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="wrap">
         <p class="crumbs"><a href="../">LearnCode Hub</a> / Learn JavaScript</p>
@@ -142,8 +149,28 @@ console.log(square(4)); // 16</code></pre></div>
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>All courses belong to their creators. LearnCode Hub only links to them.</p>
-      <p>Know a great course? <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Course+suggestion">Suggest it on GitHub</a>. Like the site? <a href="https://github.com/Rafee885/learncode-hub">Give it a star</a> and share it with a friend.</p>
+      <div class="foot-grid">
+        <div>
+          <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+          <p>Free coding basics, practice and the best free courses. All courses belong to their creators; LearnCode Hub only links to them.</p>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <a href="../python/">Python</a>
+          <a href="../javascript/">JavaScript</a>
+          <a href="../c/">C</a>
+          <a href="../cpp/">C++</a>
+          <a href="../java/">Java</a>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <a href="../challenges/">Challenges</a>
+          <a href="../quiz/">Language quiz</a>
+          <a href="../projects/">Project ideas</a>
+          <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Course+suggestion">Suggest a course</a>
+        </div>
+      </div>
+      <p>Â© 2026 Rayhan Zaman Rafee Â· Made in Bangladesh</p>
     </div>
   </footer>
   <script data-goatcounter="https://learncode-hub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>

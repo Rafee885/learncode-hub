@@ -171,7 +171,7 @@ foreach ($g in $guides) {
   <title>$(ConvertTo-Html5 $g.title)</title>
   <meta name="description" content="$(ConvertTo-Html5 $g.desc)">
   <link rel="canonical" href="$url">
-  <meta name="theme-color" content="#3b5bdb">
+  <meta name="theme-color" content="#5b4cf0">
   <link rel="icon" href="../favicon.svg" type="image/svg+xml">
   <meta property="og:type" content="article">
   <meta property="og:site_name" content="LearnCode Hub">
@@ -183,21 +183,28 @@ foreach ($g in $guides) {
   <meta name="twitter:image" content="$($base)og-image.png">
   <script type="application/ld+json">$crumbLd</script>
   <script type="application/ld+json">$faqLd</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="../styles.css">
 </head>
 <body>
+  <a class="skip" href="#main">Skip to content</a>
   <header class="site-header">
     <div class="wrap nav">
-      <a href="../" class="logo">&lt;/&gt; LearnCode Hub</a>
-      <nav>
+      <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+      <nav aria-label="Main">
         <a href="#basics">Basics</a>
         <a href="#courses">Courses</a>
-        <a href="#faq">FAQ</a>
+        <a href="../challenges/">Challenges</a>
+        <a href="../quiz/">Quiz</a>
+        <a href="../projects/">Projects</a>
+        <a href="../#about">About</a>
       </nav>
     </div>
   </header>
 
-  <main>
+  <main id="main">
     <section class="hero">
       <div class="wrap">
         <p class="crumbs"><a href="../">LearnCode Hub</a> / Learn $(ConvertTo-Html5 $g.name)</p>
@@ -253,8 +260,28 @@ $others
 
   <footer class="site-footer">
     <div class="wrap">
-      <p>All courses belong to their creators. LearnCode Hub only links to them.</p>
-      <p>Know a great course? <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Course+suggestion">Suggest it on GitHub</a>. Like the site? <a href="https://github.com/Rafee885/learncode-hub">Give it a star</a> and share it with a friend.</p>
+      <div class="foot-grid">
+        <div>
+          <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+          <p>Free coding basics, practice and the best free courses. All courses belong to their creators; LearnCode Hub only links to them.</p>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <a href="../python/">Python</a>
+          <a href="../javascript/">JavaScript</a>
+          <a href="../c/">C</a>
+          <a href="../cpp/">C++</a>
+          <a href="../java/">Java</a>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <a href="../challenges/">Challenges</a>
+          <a href="../quiz/">Language quiz</a>
+          <a href="../projects/">Project ideas</a>
+          <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Course+suggestion">Suggest a course</a>
+        </div>
+      </div>
+      <p>© 2026 Rayhan Zaman Rafee · Made in Bangladesh</p>
     </div>
   </footer>
   <script data-goatcounter="https://learncode-hub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
@@ -267,7 +294,7 @@ $others
 
 # ---------- sitemap.xml ----------
 $today = Get-Date -Format 'yyyy-MM-dd'
-$urls = @($base) + ($guides | ForEach-Object { $base + $_.slug + '/' })
+$urls = @($base) + ($guides | ForEach-Object { $base + $_.slug + '/' }) + @(($base + 'challenges/'), ($base + 'quiz/'), ($base + 'projects/'))
 $sitemap = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" +
   (($urls | ForEach-Object { "  <url>`n    <loc>$_</loc>`n    <lastmod>$today</lastmod>`n  </url>" }) -join "`n") + "`n</urlset>`n"
 Save-Text (Join-Path $root 'sitemap.xml') $sitemap

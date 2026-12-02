@@ -5,6 +5,12 @@
     if (text != null) n.textContent = text;
     return n;
   };
+  const DOT = { "C++": "Cpp", "Web (HTML/CSS)": "Web" };
+  const withDot = (b, lang) => {
+    const k = DOT[lang] || lang;
+    if (["Python", "C", "Cpp", "JavaScript", "Java", "Web"].includes(k)) b.prepend(el("span", "dot " + k));
+    return b;
+  };
 
   // ----- Basics tabs -----
   const tabs = document.getElementById("basic-tabs");
@@ -24,7 +30,7 @@
     });
   }
   langs.forEach(lang => {
-    const b = el("button", "tab", lang);
+    const b = withDot(el("button", "tab", lang), lang);
     b.type = "button";
     b.setAttribute("role", "tab");
     b.dataset.lang = lang;
@@ -43,7 +49,7 @@
 
   const courseLangs = ["", ...new Set(COURSES.map(c => c.lang))];
   courseLangs.forEach(lang => {
-    const b = el("button", "chip" + (lang === "" ? " active" : ""), lang || "All");
+    const b = withDot(el("button", "chip" + (lang === "" ? " active" : ""), lang || "All"), lang);
     b.type = "button";
     b.addEventListener("click", () => {
       activeLang = lang;
@@ -64,7 +70,7 @@
     grid.replaceChildren(...list.map(c => {
       const card = el("article", "card");
       const tags = el("div", "tags");
-      [c.lang, c.level, c.format].forEach(t => tags.append(el("span", "tag", t)));
+      [c.lang, c.level, c.format].forEach((t, i) => tags.append(el("span", i ? "tag" : "tag lang", t)));
       const a = el("a", "go", "Open course →");
       a.href = c.url;
       a.target = "_blank";

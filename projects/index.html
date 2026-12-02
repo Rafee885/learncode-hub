@@ -1,0 +1,193 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>18 Beginner Coding Project Ideas, With Step-by-Step Milestones | LearnCode Hub</title>
+  <meta name="description" content="18 beginner programming project ideas for Python, JavaScript, Java, C and C++. Each one has clear milestones, what you will learn, and a stretch goal. Free.">
+  <link rel="canonical" href="https://rafee885.github.io/learncode-hub/projects/">
+  <meta name="theme-color" content="#5b4cf0">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LearnCode Hub">
+  <meta property="og:title" content="18 beginner coding projects, broken into small steps">
+  <meta property="og:description" content="Pick a project, follow the milestones, finish something real.">
+  <meta property="og:url" content="https://rafee885.github.io/learncode-hub/projects/">
+  <meta property="og:image" content="https://rafee885.github.io/learncode-hub/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+      <nav aria-label="Main">
+        <a href="../#basics">Learn</a>
+        <a href="../#courses">Courses</a>
+        <a href="../challenges/">Challenges</a>
+        <a href="../quiz/">Quiz</a>
+        <a href="./" aria-current="page">Projects</a>
+        <a href="../#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="wrap">
+      <p class="crumbs"><a href="../">Home</a> / Projects</p>
+      <span class="label">Build something</span>
+      <h1>Beginner project ideas</h1>
+      <p class="sub">Tutorials teach you the words. Projects teach you to speak. Each idea below is broken into small milestones, so you always know the next step. Finish milestone 1 before you look at milestone 2.</p>
+
+      <div class="filters">
+        <select class="field" id="p-lang" aria-label="Language">
+          <option value="">Any language</option>
+          <option>Python</option><option>JavaScript</option><option>Java</option><option>C</option><option>C++</option>
+        </select>
+        <select class="field" id="p-level" aria-label="Level">
+          <option value="">Any level</option>
+          <option>Starter</option><option>Next step</option><option>Challenge</option>
+        </select>
+        <span class="q-step" id="p-count" aria-live="polite"></span>
+      </div>
+
+      <div class="proj-grid" id="p-grid"></div>
+    </div>
+  </main>
+
+  <section class="cta-band">
+    <div class="wrap">
+      <div>
+        <h2>Not ready for a project yet?</h2>
+        <p>Warm up with 15 small challenges first. They use the same skills.</p>
+      </div>
+      <a class="btn" href="../challenges/">Go to challenges →</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+          <p>Free coding basics, practice and the best free courses. All courses belong to their creators; LearnCode Hub only links to them.</p>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <a href="../python/">Python</a>
+          <a href="../javascript/">JavaScript</a>
+          <a href="../c/">C</a>
+          <a href="../cpp/">C++</a>
+          <a href="../java/">Java</a>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <a href="../challenges/">Challenges</a>
+          <a href="../quiz/">Language quiz</a>
+          <a href="./">Project ideas</a>
+          <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Project+idea">Suggest a project</a>
+        </div>
+      </div>
+      <p>© 2026 Rayhan Zaman Rafee · Made in Bangladesh</p>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    "use strict";
+    const P = [
+      ["Number guessing game", "Starter", ["Python", "JavaScript", "C"], "The computer picks a secret number from 1 to 100 and you guess until you get it.",
+        ["Pick a random number and read one guess", "Say \"too high\" or \"too low\"", "Loop until the guess is right", "Count the guesses and print the score"],
+        "random numbers, input, loops, if/else", "Add difficulty levels with different ranges and a guess limit."],
+      ["Tip and bill splitter", "Starter", ["Python", "JavaScript", "Java"], "Enter a bill, a tip percent and the number of people; get what each person pays.",
+        ["Read the three numbers", "Work out the tip and the total", "Divide by people and round to 2 decimals", "Reject bad input like 0 people"],
+        "numbers, maths, rounding, input checks", "Let each person choose a different tip."],
+      ["Unit converter", "Starter", ["Python", "JavaScript", "C", "Java"], "Convert between Celsius and Fahrenheit, km and miles, kg and pounds.",
+        ["Do one conversion with a fixed number", "Ask the user which conversion they want", "Put each formula in its own function", "Keep running until the user types quit"],
+        "functions, menus, loops", "Add currency conversion with your own rates table."],
+      ["Rock, paper, scissors", "Starter", ["Python", "JavaScript", "C++"], "Play against the computer, best of five.",
+        ["Read the player's choice", "Pick a random choice for the computer", "Decide who wins the round", "Keep score and stop at 3 wins"],
+        "random choice, comparisons, counters", "Make the computer learn the player's favourite move."],
+      ["Multiplication quiz", "Starter", ["Python", "C", "Java"], "Ask 10 random times-table questions and give a score at the end.",
+        ["Make one random question", "Check the answer", "Repeat 10 times", "Show the score and the questions you missed"],
+        "loops, random numbers, lists", "Add a timer and save the best score to a file."],
+      ["Password strength checker", "Starter", ["Python", "C", "JavaScript"], "Rate a password as weak, medium or strong and say why.",
+        ["Check the length", "Check for upper case, lower case, digits and symbols", "Turn the checks into a score", "Print tips to make it stronger"],
+        "strings, character checks, counting", "Reject passwords from a list of common ones."],
+      ["To-do list", "Next step", ["JavaScript", "Python"], "Add, finish and delete tasks. The list is still there when you come back.",
+        ["Add tasks to a list and show them", "Mark a task done", "Delete a task", "Save the list (localStorage in the browser, a file in Python)"],
+        "lists or arrays, events or menus, saving data", "Add due dates and sort by the closest one."],
+      ["Student grade manager", "Next step", ["C", "C++", "Java"], "Store students and their marks, then show averages and grades.",
+        ["Store one student's name and marks", "Store many students in an array", "Calculate each average and letter grade", "Find the top student"],
+        "arrays, structs or classes, loops", "Save and load the records from a file."],
+      ["Expense tracker", "Next step", ["Python", "JavaScript"], "Record what you spend and see the total per category.",
+        ["Add an expense with amount and category", "Show all expenses", "Total by category", "Show this month only"],
+        "dictionaries or objects, dates, summing", "Draw a simple bar chart of categories."],
+      ["Quiz app", "Next step", ["JavaScript", "Python", "Java"], "A multiple-choice quiz on any topic you like.",
+        ["Store questions and answers in a list", "Show one question at a time", "Check the answer and keep score", "Shuffle the questions every game"],
+        "data structures, state, shuffling", "Load questions from a JSON or text file."],
+      ["Tic-tac-toe", "Next step", ["Python", "JavaScript", "C++", "Java"], "Two players take turns on a 3×3 board.",
+        ["Draw the empty board", "Let players place X and O", "Detect a win or a draw", "Ask to play again"],
+        "2D arrays, loops, game logic", "Add a computer player that never loses."],
+      ["Bank account simulator", "Next step", ["Java", "C++", "Python"], "Open accounts, deposit, withdraw and see a history.",
+        ["Make an Account class with a balance", "Add deposit and withdraw", "Block withdrawing more than the balance", "Keep a list of transactions"],
+        "classes, methods, validation", "Add a savings account that earns interest every month."],
+      ["Weather dashboard", "Challenge", ["JavaScript"], "Type a city and see today's weather from a free weather API.",
+        ["Fetch the weather for one fixed city", "Show temperature and conditions", "Add a search box", "Handle cities that do not exist"],
+        "fetch, JSON, async/await, error handling", "Show a 5-day forecast and remember the last city."],
+      ["Hangman", "Challenge", ["Python", "C", "JavaScript"], "Guess the hidden word one letter at a time before you run out of lives.",
+        ["Pick a word and show it as underscores", "Reveal letters the player guesses", "Count wrong guesses", "Win and lose messages"],
+        "strings, sets, loops", "Draw the hangman step by step in text art."],
+      ["Library management system", "Challenge", ["Java", "C++"], "Add books, lend them to members and track due dates.",
+        ["Book and Member classes", "Lend and return a book", "Stop lending a book that is out", "List overdue books"],
+        "classes, lists, relationships between objects", "Save everything to files and load it on start."],
+      ["Text adventure game", "Challenge", ["Python", "C++", "JavaScript"], "Explore rooms, pick up items and solve one puzzle.",
+        ["Make three rooms you can move between", "Add items you can pick up", "Lock a door that needs an item", "Add a win ending"],
+        "dictionaries or maps, state, parsing commands", "Add a save-game feature."],
+      ["Snake game", "Challenge", ["JavaScript", "C++"], "The classic: eat food, grow longer, do not hit yourself.",
+        ["Draw a grid and a snake that moves", "Control it with arrow keys", "Add food and grow", "Detect crashes and show the score"],
+        "game loops, arrays, keyboard events", "Speed up as the score goes up and keep a high score."],
+      ["Matrix calculator", "Challenge", ["C", "C++", "Python"], "Add, subtract and multiply matrices that the user types in.",
+        ["Read a matrix of any size", "Add and subtract two matrices", "Multiply them and check the sizes match", "Print the result neatly"],
+        "2D arrays, nested loops, functions", "Add transpose and determinant."]
+    ];
+    const SLUG = { Python: "Python", JavaScript: "JavaScript", Java: "Java", C: "C", "C++": "Cpp" };
+    const grid = document.getElementById("p-grid");
+    const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+
+    P.forEach(([title, level, langs, desc, steps, learn, stretch]) => {
+      const card = el("article", "proj");
+      card.dataset.level = level;
+      card.dataset.langs = langs.join("|");
+      const tags = el("div", "tags");
+      tags.append(el("span", "tag lang", level));
+      langs.forEach(l => { const t = el("span", "tag"); t.append(el("span", "dot " + SLUG[l]), document.createTextNode(l)); tags.append(t); });
+      const ol = el("ol");
+      steps.forEach(s => ol.append(el("li", null, s)));
+      const lp = el("p", "learn"); lp.append(el("b", null, "You'll learn: "), document.createTextNode(learn));
+      card.append(tags, el("h3", null, title), el("p", null, desc), ol, lp, el("p", "stretch", "Stretch goal: " + stretch));
+      grid.append(card);
+    });
+
+    const lang = document.getElementById("p-lang"), level = document.getElementById("p-level"), count = document.getElementById("p-count");
+    function filter() {
+      let n = 0;
+      grid.querySelectorAll(".proj").forEach(c => {
+        const ok = (!lang.value || c.dataset.langs.split("|").includes(lang.value)) && (!level.value || c.dataset.level === level.value);
+        c.hidden = !ok;
+        if (ok) n++;
+      });
+      count.textContent = n + (n === 1 ? " project" : " projects");
+    }
+    lang.addEventListener("change", filter);
+    level.addEventListener("change", filter);
+    filter();
+  })();
+  </script>
+  <script data-goatcounter="https://learncode-hub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

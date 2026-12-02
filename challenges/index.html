@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>15 Free Coding Challenges for Beginners (Python and JavaScript) | LearnCode Hub</title>
+  <meta name="description" content="Solve 15 beginner coding challenges in Python or JavaScript right in your browser. Instant tests, hints, and your progress is saved. Free, no sign-up.">
+  <link rel="canonical" href="https://rafee885.github.io/learncode-hub/challenges/">
+  <meta name="theme-color" content="#5b4cf0">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LearnCode Hub">
+  <meta property="og:title" content="15 free beginner coding challenges, in your browser">
+  <meta property="og:description" content="Python or JavaScript. Write code, press Run, see the tests pass. No sign-up.">
+  <meta property="og:url" content="https://rafee885.github.io/learncode-hub/challenges/">
+  <meta property="og:image" content="https://rafee885.github.io/learncode-hub/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+      <nav aria-label="Main">
+        <a href="../#basics">Learn</a>
+        <a href="../#courses">Courses</a>
+        <a href="./" aria-current="page">Challenges</a>
+        <a href="../quiz/">Quiz</a>
+        <a href="../projects/">Projects</a>
+        <a href="../#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="wrap">
+      <p class="crumbs"><a href="../">Home</a> / Challenges</p>
+      <span class="label">Practice</span>
+      <h1>Coding challenges</h1>
+      <p class="sub">15 small problems, from "say hello" to Fibonacci. Write a function, press Run, and the tests tell you if it works. Everything runs in your browser and your progress is saved on this device.</p>
+
+      <div class="tabs" id="ch-langs" role="tablist" aria-label="Language">
+        <button type="button" class="tab" role="tab" data-l="py"><span class="dot Python"></span>Python</button>
+        <button type="button" class="tab" role="tab" data-l="js"><span class="dot JavaScript"></span>JavaScript</button>
+      </div>
+
+      <div class="ch-layout">
+        <aside>
+          <p class="q-step" id="ch-progress-text">0 of 15 solved</p>
+          <div class="progress" aria-hidden="true"><i id="ch-progress-bar"></i></div>
+          <ul class="ch-list" id="ch-list" aria-label="Challenges"></ul>
+        </aside>
+
+        <div class="ch-main" id="ch-main">
+          <h2 id="ch-title">Loading…</h2>
+          <p class="ch-prompt" id="ch-prompt"></p>
+          <div class="ch-meta">
+            <span class="tag" id="ch-level"></span>
+            <span class="tag">function <b id="ch-fn"></b></span>
+          </div>
+          <div class="examples" id="ch-examples" aria-label="Examples"></div>
+
+          <div class="editor">
+            <div class="editor-bar">
+              <span class="dots" aria-hidden="true"><i></i><i></i><i></i></span>
+              <span id="ch-file">solution.py</span>
+              <span class="spacer"></span>
+              <span class="run-key">Ctrl + Enter</span>
+              <button type="button" class="btn small" id="ch-reset">Reset</button>
+              <button type="button" class="btn run small" id="ch-run">▶ Run</button>
+            </div>
+            <textarea id="ch-code" spellcheck="false" aria-label="Your code"></textarea>
+            <div class="out" id="ch-out" aria-live="polite"></div>
+          </div>
+
+          <ul class="results" id="ch-results" aria-live="polite"></ul>
+
+          <details class="hint" id="ch-hint">
+            <summary>Stuck? Show a hint</summary>
+            <p id="ch-hint-text"></p>
+          </details>
+
+          <div class="q-nav">
+            <button type="button" class="btn" id="ch-prev">← Previous</button>
+            <button type="button" class="btn primary" id="ch-next">Next →</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+          <p>Free coding basics, practice and the best free courses. All courses belong to their creators; LearnCode Hub only links to them.</p>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <a href="../python/">Python</a>
+          <a href="../javascript/">JavaScript</a>
+          <a href="../c/">C</a>
+          <a href="../cpp/">C++</a>
+          <a href="../java/">Java</a>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <a href="./">Challenges</a>
+          <a href="../quiz/">Language quiz</a>
+          <a href="../projects/">Project ideas</a>
+          <a href="https://github.com/Rafee885/learncode-hub">Star on GitHub</a>
+        </div>
+      </div>
+      <p>© 2026 Rayhan Zaman Rafee · Made in Bangladesh</p>
+    </div>
+  </footer>
+
+  <script src="../runner.js"></script>
+  <script src="challenges.js"></script>
+  <script data-goatcounter="https://learncode-hub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>

@@ -1,0 +1,218 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which Programming Language Should I Learn First? (5-Question Quiz) | LearnCode Hub</title>
+  <meta name="description" content="Not sure where to start? Answer 5 quick questions and get a first programming language that fits your goals: Python, JavaScript, Java, C or C++. Free, no sign-up.">
+  <link rel="canonical" href="https://rafee885.github.io/learncode-hub/quiz/">
+  <meta name="theme-color" content="#5b4cf0">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="LearnCode Hub">
+  <meta property="og:title" content="Which programming language should you learn first?">
+  <meta property="og:description" content="5 questions, 30 seconds, one clear answer.">
+  <meta property="og:url" content="https://rafee885.github.io/learncode-hub/quiz/">
+  <meta property="og:image" content="https://rafee885.github.io/learncode-hub/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+      <nav aria-label="Main">
+        <a href="../#basics">Learn</a>
+        <a href="../#courses">Courses</a>
+        <a href="../challenges/">Challenges</a>
+        <a href="./" aria-current="page">Quiz</a>
+        <a href="../projects/">Projects</a>
+        <a href="../#about">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="section">
+    <div class="wrap quiz">
+      <p class="crumbs"><a href="../">Home</a> / Quiz</p>
+      <span class="label">30-second quiz</span>
+      <h1>Which language should you learn first?</h1>
+      <p class="sub">Five questions about what you want to build. There is no wrong answer, and every language here is a good start.</p>
+      <div class="q-card" id="quiz" aria-live="polite"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="foot-grid">
+        <div>
+          <a href="../" class="logo"><span class="logo-mark">&lt;/&gt;</span> LearnCode Hub</a>
+          <p>Free coding basics, practice and the best free courses. All courses belong to their creators; LearnCode Hub only links to them.</p>
+        </div>
+        <div>
+          <h4>Learn</h4>
+          <a href="../python/">Python</a>
+          <a href="../javascript/">JavaScript</a>
+          <a href="../c/">C</a>
+          <a href="../cpp/">C++</a>
+          <a href="../java/">Java</a>
+        </div>
+        <div>
+          <h4>Tools</h4>
+          <a href="../challenges/">Challenges</a>
+          <a href="./">Language quiz</a>
+          <a href="../projects/">Project ideas</a>
+          <a href="https://github.com/Rafee885/learncode-hub">Star on GitHub</a>
+        </div>
+      </div>
+      <p>© 2026 Rayhan Zaman Rafee · Made in Bangladesh</p>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    "use strict";
+    const L = ["Python", "JavaScript", "Java", "C", "C++"];
+    const COLOR = { Python: "var(--py)", JavaScript: "var(--js)", Java: "var(--java)", C: "var(--c)", "C++": "var(--cpp)" };
+    const SLUG = { Python: "python", JavaScript: "javascript", Java: "java", C: "c", "C++": "cpp" };
+    // score order: Python, JavaScript, Java, C, C++
+    const Q = [
+      { q: "What do you most want to build?", a: [
+        ["Websites and web apps", [1, 4, 0, 0, 0]],
+        ["Games", [1, 1, 1, 0, 4]],
+        ["Data, AI or automation scripts", [4, 1, 0, 0, 0]],
+        ["Android apps or big company software", [0, 1, 4, 0, 1]],
+        ["Robots, electronics or how computers really work", [1, 0, 0, 4, 2]] ] },
+      { q: "Have you written any code before?", a: [
+        ["Never, this is my first time", [3, 2, 0, 0, 0]],
+        ["A little (a tutorial or two)", [2, 2, 1, 1, 0]],
+        ["Yes, I know some basics", [1, 1, 2, 2, 2]] ] },
+      { q: "Does your school, college or job use a language already?", a: [
+        ["Yes, C", [0, 0, 0, 5, 1]],
+        ["Yes, C++", [0, 0, 0, 1, 5]],
+        ["Yes, Java", [0, 0, 5, 0, 0]],
+        ["Yes, Python", [5, 0, 0, 0, 0]],
+        ["No, or I'm not sure", [1, 1, 0, 0, 0]] ] },
+      { q: "What matters most to you right now?", a: [
+        ["Seeing results fast", [3, 3, 0, 0, 0]],
+        ["Getting a job", [2, 3, 2, 0, 1]],
+        ["Passing exams and contests", [1, 0, 1, 2, 3]],
+        ["Understanding things deeply", [0, 0, 1, 4, 2]] ] },
+      { q: "How do you like to learn?", a: [
+        ["See it on screen right away", [1, 4, 0, 0, 0]],
+        ["Short, readable code", [4, 1, 0, 0, 0]],
+        ["Clear rules and structure", [0, 0, 3, 1, 2]],
+        ["Build it from the ground up", [0, 0, 0, 3, 2]] ] }
+    ];
+    const WHY = {
+      Python: "Python reads almost like English, so you spend your time on ideas instead of symbols. It is the main language for data, AI and automation, and many universities start with it.",
+      JavaScript: "JavaScript runs in every browser, so you can build something you can see and share on day one. It is the language of the web, front end and back end.",
+      Java: "Java is strict in a helpful way: it teaches you to organise code well. It powers Android, banks and big company systems, and it is a common university language.",
+      C: "C shows you how a computer really works: memory, bytes and speed. It is harder at first, but everything else feels easier after it. Great for electronics and systems.",
+      "C++": "C++ is fast and powerful. It is the language of game engines and competitive programming, and it builds on C, so you learn how things work under the hood."
+    };
+
+    const box = document.getElementById("quiz");
+    const el = (tag, cls, text) => { const n = document.createElement(tag); if (cls) n.className = cls; if (text != null) n.textContent = text; return n; };
+    let answers = [];
+
+    function ask(i) {
+      const item = Q[i];
+      const opts = el("div", "options");
+      item.a.forEach(([label], j) => {
+        const b = el("button", "option");
+        b.type = "button";
+        b.append(el("kbd", null, String(j + 1)), document.createTextNode(" " + label));
+        b.addEventListener("click", () => pick(i, j));
+        opts.append(b);
+      });
+      const nav = el("div", "q-nav");
+      const back = el("button", "btn", "← Back");
+      back.type = "button";
+      back.disabled = i === 0;
+      back.addEventListener("click", () => { answers.pop(); ask(i - 1); });
+      nav.append(back, el("span", "q-step", "Press 1–" + item.a.length + " to answer"));
+      box.replaceChildren(el("p", "q-step", "Question " + (i + 1) + " of " + Q.length), el("h2", null, item.q), opts, nav);
+      box.dataset.q = i;
+      opts.querySelector("button").focus({ preventScroll: true });
+    }
+
+    function pick(i, j) {
+      answers[i] = j;
+      answers.length = i + 1;
+      if (i + 1 < Q.length) ask(i + 1); else result(answers);
+    }
+
+    function result(ans, shared) {
+      delete box.dataset.q;
+      const score = [0, 0, 0, 0, 0];
+      ans.forEach((j, i) => Q[i].a[j][1].forEach((v, k) => score[k] += v));
+      const order = L.map((n, k) => ({ n, s: score[k] })).sort((a, b) => b.s - a.s);
+      const total = score.reduce((a, b) => a + b, 0) || 1;
+      const top = order[0].n, second = order[1].n;
+
+      const bars = el("div", "bars");
+      order.forEach(({ n, s }) => {
+        const row = el("div", "bar");
+        const track = el("div", "track"), fill = el("div", "fill");
+        fill.style.width = Math.round(s / total * 100) + "%";
+        fill.style.background = COLOR[n];
+        track.append(fill);
+        row.append(el("span", null, n), track, el("span", "pct", Math.round(s / total * 100) + "%"));
+        bars.append(row);
+      });
+
+      const links = el("div", "hero-actions");
+      const a1 = el("a", "btn primary", "Learn " + top + " basics →"); a1.href = "../" + SLUG[top] + "/";
+      links.append(a1);
+      if (top === "Python" || top === "JavaScript") {
+        const a2 = el("a", "btn", "Try a " + top + " challenge"); a2.href = "../challenges/"; links.append(a2);
+      }
+      const a3 = el("a", "btn", "Project ideas"); a3.href = "../projects/"; links.append(a3);
+
+      const share = el("button", "btn", "Copy link to my result");
+      share.type = "button";
+      const url = location.origin + location.pathname + "?r=" + ans.join("");
+      share.addEventListener("click", async () => {
+        try { await navigator.clipboard.writeText(url); share.textContent = "Link copied ✓"; }
+        catch (e) { prompt("Copy this link:", url); }
+      });
+      const again = el("button", "btn", "Take it again");
+      again.type = "button";
+      again.addEventListener("click", () => { answers = []; history.replaceState(null, "", location.pathname); ask(0); });
+      const nav = el("div", "q-nav");
+      nav.append(again, share);
+
+      const name = el("p", "result-lang", top);
+      name.style.color = COLOR[top];
+      box.replaceChildren(
+        el("p", "q-step", shared ? "A shared quiz result" : "Your result"),
+        el("h2", null, "Start with"), name,
+        el("p", null, WHY[top]),
+        el("p", "sub", "Close second: " + second + ". " + WHY[second].split(". ")[0] + "."),
+        bars, links, nav);
+      if (!shared) {
+        try { history.replaceState(null, "", "?r=" + ans.join("")); } catch (e) {}
+        if (window.goatcounter && window.goatcounter.count) window.goatcounter.count({ path: "quiz-result/" + SLUG[top], title: "Quiz: " + top, event: true });
+      }
+    }
+
+    document.addEventListener("keydown", e => {
+      if (box.dataset.q == null || e.ctrlKey || e.metaKey || e.altKey) return;
+      const n = parseInt(e.key, 10), i = +box.dataset.q;
+      if (n >= 1 && n <= Q[i].a.length) pick(i, n - 1);
+    });
+
+    const r = new URLSearchParams(location.search).get("r");
+    const parsed = r && r.length === Q.length && [...r].map(Number);
+    if (parsed && parsed.every((j, i) => j >= 0 && j < Q[i].a.length)) result(parsed, true);
+    else ask(0);
+  })();
+  </script>
+  <script data-goatcounter="https://learncode-hub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
