@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Learn C Programming for Free: Basics and the Best Free C Courses</title>
+  <meta name="description" content="Learn C from scratch: printf, variables, loops and functions with examples, plus the best free C courses, including Harvard CS50x and Beej&#39;s Guide to C.">
+  <link rel="canonical" href="https://rafee885.github.io/learncode-hub/c/">
+  <meta name="theme-color" content="#3b5bdb">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="LearnCode Hub">
+  <meta property="og:title" content="Learn C Programming for Free: Basics and the Best Free C Courses">
+  <meta property="og:description" content="Learn C from scratch: printf, variables, loops and functions with examples, plus the best free C courses, including Harvard CS50x and Beej&#39;s Guide to C.">
+  <meta property="og:url" content="https://rafee885.github.io/learncode-hub/c/">
+  <meta property="og:image" content="https://rafee885.github.io/learncode-hub/og-image.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://rafee885.github.io/learncode-hub/og-image.png">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"LearnCode Hub","item":"https://rafee885.github.io/learncode-hub/"},{"@type":"ListItem","position":2,"name":"Learn C","item":"https://rafee885.github.io/learncode-hub/c/"}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is C hard for beginners?","acceptedAnswer":{"@type":"Answer","text":"C is harder than Python because you manage types and memory yourself, but the basics are small. Many people learn C as their first language through Harvard CS50x."}},{"@type":"Question","name":"Should I learn C or Python first?","acceptedAnswer":{"@type":"Answer","text":"Python is easier to start with and gets you building things faster. C is the better choice if your university course uses it or you want to understand how computers work. Many learners do Python first, then C."}},{"@type":"Question","name":"What is the best free course to learn C?","acceptedAnswer":{"@type":"Answer","text":"Harvard CS50x is the most popular free introduction and teaches C in its first weeks. For practice in the browser, try Learn-C.org, and for depth on pointers read Beej\u0027s Guide to C."}}]}</script>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="../" class="logo">&lt;/&gt; LearnCode Hub</a>
+      <nav>
+        <a href="#basics">Basics</a>
+        <a href="#courses">Courses</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <p class="crumbs"><a href="../">LearnCode Hub</a> / Learn C</p>
+        <h1>Learn C for free</h1>
+        <p>C shows you how computers really work underneath. Learn the basics on this page, then pick a free C course.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#basics">Start with the basics</a>
+          <a class="btn" href="#courses">Best free C courses</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap section prose">
+      <h2>Why learn C?</h2>
+      <p>C is the language underneath operating systems, embedded devices and many other programming languages. Learning it teaches you how memory, pointers and compilers work, and it is taught in most university computer science courses.</p>
+      <h3>What you can build</h3>
+      <ul>
+        <li>Programs for microcontrollers and embedded devices</li>
+        <li>Fast command-line tools</li>
+        <li>Data structures such as linked lists, stacks and trees</li>
+        <li>Your own small shell, file utilities or text games</li>
+        <li>A strong base for learning C++, Java and other languages</li>
+      </ul>
+      <h3>How to run C code</h3>
+      <p>C needs a compiler. On Windows, install <a href="https://www.msys2.org/">MSYS2</a> and its GCC package, or use Visual Studio. On macOS run <code>xcode-select --install</code>, and on Linux install <code>gcc</code>. Then compile with <code>gcc hello.c -o hello</code> and run the program with <code>./hello</code>.</p>
+    </section>
+
+    <section id="basics" class="wrap section">
+      <h2>C basics</h2>
+      <p class="sub">C is compiled before it runs. Every variable has a type, and every statement ends with a semicolon.</p>
+      <div class="basics-panel">
+        <div class="lesson"><h3>1. Print output</h3><p>printf prints text. main is where the program starts.</p><pre><code>#include &lt;stdio.h&gt;
+
+int main(void) {
+    printf(&quot;Hello, world!\n&quot;);
+    return 0;
+}</code></pre></div>
+        <div class="lesson"><h3>2. Variables</h3><p>Declare the type first: int, float, char.</p><pre><code>int age = 20;
+float height = 1.65;
+printf(&quot;Age: %d\n&quot;, age);</code></pre></div>
+        <div class="lesson"><h3>3. Loops</h3><p>A for loop has start; condition; step.</p><pre><code>for (int i = 1; i &lt;= 5; i++) {
+    printf(&quot;Count: %d\n&quot;, i);
+}</code></pre></div>
+        <div class="lesson"><h3>4. Functions</h3><p>Say the return type and the parameter types.</p><pre><code>int square(int n) {
+    return n * n;
+}
+
+// square(4) gives 16</code></pre></div>
+      </div>
+    </section>
+
+    <section id="courses" class="wrap section">
+      <h2>Best free C courses</h2>
+      <p class="sub">Free (or free to audit) courses from trusted creators, picked for beginners.</p>
+      <div class="grid">
+        <article class="card">
+          <div class="tags"><span class="tag">C</span><span class="tag">Beginner</span><span class="tag">Video + exercises</span></div>
+          <h3>CS50x: Introduction to Computer Science</h3>
+          <p class="by">by Harvard University</p>
+          <p class="desc">The famous intro to computer science. Most of the first half is taught in C.</p>
+          <a class="go" href="https://cs50.harvard.edu/x/" target="_blank" rel="noopener">Open course &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="tags"><span class="tag">C</span><span class="tag">Beginner</span><span class="tag">Interactive</span></div>
+          <h3>Learn C</h3>
+          <p class="by">by Learn-C.org</p>
+          <p class="desc">Short lessons with a code editor right in the browser.</p>
+          <a class="go" href="https://www.learn-c.org/" target="_blank" rel="noopener">Open course &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="tags"><span class="tag">C</span><span class="tag">Beginner</span><span class="tag">Reading</span></div>
+          <h3>C Programming Tutorial</h3>
+          <p class="by">by Programiz</p>
+          <p class="desc">Clear step-by-step pages with many small examples.</p>
+          <a class="go" href="https://www.programiz.com/c-programming" target="_blank" rel="noopener">Open course &rarr;</a>
+        </article>
+        <article class="card">
+          <div class="tags"><span class="tag">C</span><span class="tag">Intermediate</span><span class="tag">Book (free online)</span></div>
+          <h3>Beej&#39;s Guide to C Programming</h3>
+          <p class="by">by Brian &quot;Beej&quot; Hall</p>
+          <p class="desc">A friendly, detailed guide that goes deep into pointers and memory.</p>
+          <a class="go" href="https://beej.us/guide/bgc/" target="_blank" rel="noopener">Open course &rarr;</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="faq" class="wrap section faq">
+      <h2>C questions</h2>
+      <details><summary>Is C hard for beginners?</summary><p>C is harder than Python because you manage types and memory yourself, but the basics are small. Many people learn C as their first language through Harvard CS50x.</p></details>
+      <details><summary>Should I learn C or Python first?</summary><p>Python is easier to start with and gets you building things faster. C is the better choice if your university course uses it or you want to understand how computers work. Many learners do Python first, then C.</p></details>
+      <details><summary>What is the best free course to learn C?</summary><p>Harvard CS50x is the most popular free introduction and teaches C in its first weeks. For practice in the browser, try Learn-C.org, and for depth on pointers read Beej&#39;s Guide to C.</p></details>
+    </section>
+
+    <section class="wrap section">
+      <h2>Learn another language</h2>
+      <div class="guide-links">
+        <a class="btn" href="../python/">Learn Python</a>
+        <a class="btn" href="../cpp/">Learn C++</a>
+        <a class="btn" href="../javascript/">Learn JavaScript</a>
+        <a class="btn" href="../java/">Learn Java</a>
+        <a class="btn" href="../#courses">All courses</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>All courses belong to their creators. LearnCode Hub only links to them.</p>
+      <p>Know a great course? <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Course+suggestion">Suggest it on GitHub</a>. Like the site? <a href="https://github.com/Rafee885/learncode-hub">Give it a star</a> and share it with a friend.</p>
+    </div>
+  </footer>
+</body>
+</html>

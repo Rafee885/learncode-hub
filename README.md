@@ -10,6 +10,8 @@ It is a plain static site (HTML, CSS, JavaScript), so it needs no build step and
 - `styles.css`: the design (supports light and dark mode)
 - `data.js`: **the course list and code basics. Edit this file to add courses.**
 - `app.js`: tabs, search and filters
+- `python/`, `c/`, `cpp/`, `javascript/`, `java/`: one guide page per language, made for search engines
+- `build-pages.ps1`: rebuilds those guide pages and `sitemap.xml` from `data.js`
 
 ## Add a course
 
@@ -18,6 +20,12 @@ Open `data.js` and copy one course block:
 ```js
 { title: "Course name", creator: "Who made it", lang: "Python", level: "Beginner", format: "Video",
   desc: "One sentence about it.", url: "https://..." },
+```
+
+Then rebuild the language guide pages so they include it:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File build-pages.ps1
 ```
 
 ## Run it on your computer
