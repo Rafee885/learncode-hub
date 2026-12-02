@@ -281,7 +281,7 @@ $others
           <a href="https://github.com/Rafee885/learncode-hub/issues/new?title=Course+suggestion">Suggest a course</a>
         </div>
       </div>
-      <p>© 2026 Rayhan Zaman Rafee · Made in Bangladesh</p>
+      <p>&copy; 2026 Rayhan Zaman Rafee &middot; Made in Bangladesh</p>
     </div>
   </footer>
   <script data-goatcounter="https://learncode-hub.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
