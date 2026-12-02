@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LearnCode Hub</title>
+  <meta name="description" content="Learn the basics of Python, C, JavaScript and more, plus a hand-picked list of the best free courses from top creators.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap nav">
+      <a href="#" class="logo">&lt;/&gt; LearnCode Hub</a>
+      <nav>
+        <a href="#basics">Basics</a>
+        <a href="#courses">Courses</a>
+        <a href="#roadmap">Roadmap</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="wrap">
+        <h1>Learn to code, from the best teachers on the internet.</h1>
+        <p>Start with the basics of Python, C and other languages right here. Then pick a free course, chosen from many creators, to keep going.</p>
+        <div class="hero-actions">
+          <a class="btn primary" href="#basics">Start with the basics</a>
+          <a class="btn" href="#courses">Browse courses</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="basics" class="wrap section">
+      <h2>Language basics</h2>
+      <p class="sub">The same three ideas in every language: printing output, storing values, and repeating work with a loop.</p>
+      <div class="tabs" id="basic-tabs" role="tablist"></div>
+      <div class="basics-panel" id="basics-panel"></div>
+    </section>
+
+    <section id="courses" class="wrap section">
+      <h2>Best courses, from many creators</h2>
+      <p class="sub">Free (or free to audit) courses picked for beginners. Filter by language or level.</p>
+      <div class="filters">
+        <input type="search" id="search" placeholder="Search courses or creators..." aria-label="Search courses">
+        <select id="level" aria-label="Filter by level">
+          <option value="">All levels</option>
+          <option>Beginner</option>
+          <option>Intermediate</option>
+        </select>
+      </div>
+      <div class="chips" id="lang-chips"></div>
+      <p class="count" id="count"></p>
+      <div class="grid" id="course-grid"></div>
+    </section>
+
+    <section id="roadmap" class="wrap section">
+      <h2>Not sure where to start?</h2>
+      <ol class="roadmap">
+        <li><strong>Pick Python first.</strong> Its syntax is the easiest to read, so you can focus on thinking like a programmer.</li>
+        <li><strong>Learn C next.</strong> It shows you how memory and computers really work underneath.</li>
+        <li><strong>Add HTML, CSS and JavaScript.</strong> Build websites you can share with anyone.</li>
+        <li><strong>Build small projects.</strong> A calculator, a to-do list, a quiz game. Projects teach more than videos.</li>
+        <li><strong>Share your code on GitHub.</strong> It becomes your portfolio.</li>
+      </ol>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>All courses belong to their creators. LearnCode Hub only links to them.</p>
+      <p>Know a great course? Suggest it on our GitHub page.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
