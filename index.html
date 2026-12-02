@@ -98,17 +98,17 @@ for (let i = 1; i <= 3; i++) {
       <h2 id="how">Three steps, no guesswork</h2>
       <p class="sub">Most beginners quit because they don't know what to do next. Here is the path.</p>
       <div class="steps">
-        <div class="step">
+        <div class="step"><span class="step-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5a2 2 0 0 1 2-2h13v16H6a2 2 0 0 0-2 2z"/><path d="M4 21a2 2 0 0 1 2-2h13"/></svg></span>
           <h3>Learn the basics</h3>
           <p>Printing, variables and loops, side by side in Python, C, C++, JavaScript and Java.</p>
           <a href="#basics">Start learning →</a>
         </div>
-        <div class="step">
+        <div class="step"><span class="step-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M10 9l5 3-5 3z"/></svg></span>
           <h3>Practice right here</h3>
           <p>Write real code in the browser. Tests tell you straight away if your answer works.</p>
           <a href="challenges/">Open challenges →</a>
         </div>
-        <div class="step">
+        <div class="step"><span class="step-ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5z"/><path d="M6 11v5c3 2 9 2 12 0v-5"/></svg></span>
           <h3>Pick a full course</h3>
           <p>When you're ready for more, choose from 20 free courses by CS50, freeCodeCamp, MDN and others.</p>
           <a href="#courses">Browse courses →</a>
@@ -123,19 +123,19 @@ for (let i = 1; i <= 3; i++) {
         <p class="sub">Built by LearnCode Hub, for people writing their first lines of code.</p>
         <div class="features">
           <a class="feature" href="challenges/">
-            <span class="ico">{ }</span>
+            <span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v4l-2 2 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4l2 2-2 2v4a2 2 0 0 1-2 2h-2"/><path d="M9 12l2 2 4-4"/></svg></span>
             <h3>Coding challenges</h3>
             <p>15 beginner problems in Python or JavaScript. Write your answer, press Run, and see which tests pass. Your progress is saved on your device.</p>
             <span class="go">Solve the first one →</span>
           </a>
           <a class="feature" href="quiz/">
-            <span class="ico">?</span>
+            <span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-8M12 13L6 6M12 13l6-7"/><path d="M6 10V6h4M14 6h4v4"/></svg></span>
             <h3>Which language first?</h3>
             <p>Five quick questions about what you want to build and how you like to learn. Get a clear answer and where to start.</p>
             <span class="go">Take the quiz →</span>
           </a>
           <a class="feature" href="projects/">
-            <span class="ico">#</span>
+            <span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="13" width="8" height="8" rx="1.5"/><rect x="13" y="13" width="8" height="8" rx="1.5"/><rect x="8" y="3" width="8" height="8" rx="1.5"/></svg></span>
             <h3>Project ideas</h3>
             <p>Beginner projects broken into small steps, with what each one teaches and a stretch goal when you finish.</p>
             <span class="go">Find a project →</span>
@@ -153,8 +153,19 @@ for (let i = 1; i <= 3; i++) {
     </section>
 
     <div class="section-alt-wrap">
+      <section id="see" class="wrap section" aria-labelledby="see-h">
+        <span class="label">04 / See it run</span>
+        <h2 id="see-h">Watch code run, one line at a time</h2>
+        <p class="sub">Pick an idea and press <b>Next</b>. The highlighted line is the one running, the boxes show what the computer remembers, and the console shows what it prints. Change the numbers and watch the picture change.</p>
+        <div class="viz" id="viz">
+          <noscript><p>Turn on JavaScript to use the step-by-step visualiser.</p></noscript>
+        </div>
+      </section>
+    </div>
+
+    <div>
       <section id="courses" class="wrap section" aria-labelledby="courses-h">
-        <span class="label">04 / Keep going</span>
+        <span class="label">05 / Keep going</span>
         <h2 id="courses-h">Best free courses, from many creators</h2>
         <p class="sub">Free (or free to audit) courses picked for beginners. Filter by language or level.</p>
         <div class="filters">
@@ -171,8 +182,9 @@ for (let i = 1; i <= 3; i++) {
       </section>
     </div>
 
+    <div class="section-alt-wrap">
     <section id="guides" class="wrap section" aria-labelledby="guides-h">
-      <span class="label">05 / Guides</span>
+      <span class="label">06 / Guides</span>
       <h2 id="guides-h">One page per language</h2>
       <p class="sub">Why learn it, how to run it, the basics and the best free courses.</p>
       <div class="lang-cards">
@@ -183,10 +195,11 @@ for (let i = 1; i <= 3; i++) {
         <a class="lang-card" href="java/" style="--c-lang:var(--java)"><b>Java</b><span>Android, big apps, school.</span></a>
       </div>
     </section>
+    </div>
 
-    <div class="section-alt-wrap">
+    <div>
       <section id="roadmap" class="wrap section" aria-labelledby="roadmap-h">
-        <span class="label">06 / Roadmap</span>
+        <span class="label">07 / Roadmap</span>
         <h2 id="roadmap-h">Not sure where to start?</h2>
         <ol class="roadmap">
           <li><strong>Pick one language.</strong> Python is the easiest to read. Not sure? <a href="quiz/">Take the quiz</a>.</li>
@@ -198,8 +211,9 @@ for (let i = 1; i <= 3; i++) {
       </section>
     </div>
 
+    <div class="section-alt-wrap">
     <section id="about" class="wrap section" aria-labelledby="about-h">
-      <span class="label">07 / About</span>
+      <span class="label">08 / About</span>
       <div class="about">
         <img src="https://github.com/Rafee885.png?size=440" alt="Rayhan Zaman Rafee" width="220" height="220" loading="lazy">
         <div>
@@ -225,6 +239,7 @@ for (let i = 1; i <= 3; i++) {
         </div>
       </div>
     </section>
+    </div>
   </main>
 
   <section class="cta-band">
@@ -268,6 +283,7 @@ for (let i = 1; i <= 3; i++) {
   <script src="data.js"></script>
   <script src="app.js"></script>
   <script src="runner.js"></script>
+  <script src="visuals.js"></script>
   <script>
   (function () {
     const code = document.getElementById("hero-code");
