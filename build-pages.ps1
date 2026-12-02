@@ -179,8 +179,14 @@ foreach ($g in $guides) {
   <meta property="og:description" content="$(ConvertTo-Html5 $g.desc)">
   <meta property="og:url" content="$url">
   <meta property="og:image" content="$($base)og-image.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:alt" content="LearnCode Hub: free coding basics, browser challenges and the best free courses">
+  <meta property="og:locale" content="en_US">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:image" content="$($base)og-image.png">
+  <meta name="twitter:image:alt" content="LearnCode Hub: free coding basics, browser challenges and the best free courses">
   <script type="application/ld+json">$crumbLd</script>
   <script type="application/ld+json">$faqLd</script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
