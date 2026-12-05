@@ -508,3 +508,7 @@ pre {
 @media (prefers-reduced-motion: reduce) {
   * { transition: none !important; scroll-behavior: auto !important; }
 }
+
+/* Bangla pages */
+html[lang="bn"] body { font-family: "Hind Siliguri", system-ui, -apple-system, "Segoe UI", sans-serif; }
+html[lang="bn"] h1, html[lang="bn"] h2, html[lang="bn"] h3 { font-family: var(--head), "Hind Siliguri", sans-serif; letter-spacing: 0; line-height: 1.3; }
