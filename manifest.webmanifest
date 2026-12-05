@@ -1,0 +1,23 @@
+{
+  "name": "LearnCode Hub",
+  "short_name": "LearnCode",
+  "description": "Free coding basics, a which-language-first quiz and beginner challenges that run in your browser.",
+  "id": "/learncode-hub/",
+  "start_url": "/learncode-hub/",
+  "scope": "/learncode-hub/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#5b4cf0",
+  "lang": "en",
+  "categories": ["education"],
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" },
+    { "src": "favicon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ],
+  "shortcuts": [
+    { "name": "Which language first? quiz", "url": "/learncode-hub/quiz/" },
+    { "name": "Coding challenges", "url": "/learncode-hub/challenges/" }
+  ]
+}

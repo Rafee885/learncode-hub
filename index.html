@@ -33,10 +33,17 @@
   <script type="application/ld+json">
   {"@context":"https://schema.org","@type":"WebSite","name":"LearnCode Hub","url":"https://rafee885.github.io/learncode-hub/","description":"Free coding basics, in-browser coding challenges and a hand-picked list of the best free programming courses.","creator":{"@type":"Person","name":"Rayhan Zaman Rafee","url":"https://github.com/Rafee885","jobTitle":"Software Engineer","sameAs":["https://github.com/Rafee885","https://www.linkedin.com/in/rayhan-zaman-rafee-499898340/","https://www.facebook.com/rayhan.zaman.rafee/","https://www.youtube.com/channel/UCDmkFE93UYEigr1FM71CNUA"]}}
   </script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is LearnCode Hub really free?","acceptedAnswer":{"@type":"Answer","text":"Yes. Every lesson, challenge, the quiz and the project ideas are free, with no account and no ads. The courses we list are free or free to audit and belong to their creators."}},{"@type":"Question","name":"Which programming language should I learn first?","acceptedAnswer":{"@type":"Answer","text":"If you are unsure, start with Python: it reads almost like English. Pick JavaScript if you want to build websites, Java for Android or university courses, and C or C++ to learn how computers work or for programming contests. The 5-question quiz gives you a personal pick."}},{"@type":"Question","name":"Do I need to install anything to practise?","acceptedAnswer":{"@type":"Answer","text":"No. The coding challenges run JavaScript and Python directly in your browser, on a laptop or a phone. Your solved challenges are saved on your own device."}},{"@type":"Question","name":"Can I use LearnCode Hub offline or as an app?","acceptedAnswer":{"@type":"Answer","text":"Yes. Add it to your home screen (Install app in Chrome, or Share then Add to Home Screen on iPhone). Pages you have opened keep working without internet."}},{"@type":"Question","name":"How long does it take to learn the basics of coding?","acceptedAnswer":{"@type":"Answer","text":"About 20 minutes a day for four to six weeks is enough for the basics: printing, variables, conditions, loops and functions. After that, build small projects and follow one full free course."}}]}</script>
+  <link rel="alternate" hreflang="en" href="https://rafee885.github.io/learncode-hub/">
+  <link rel="alternate" hreflang="bn" href="https://rafee885.github.io/learncode-hub/bn/">
+  <link rel="alternate" hreflang="x-default" href="https://rafee885.github.io/learncode-hub/">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="styles.css">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icon-192.png">
+  <script src="site.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -50,6 +57,7 @@
         <a href="quiz/">Quiz</a>
         <a href="projects/">Projects</a>
         <a href="#about">About</a>
+        <a href="https://www.facebook.com/rayhan.zaman.rafee/" rel="me noopener">Facebook</a>
       </nav>
     </div>
   </header>
@@ -58,7 +66,7 @@
     <section class="hero">
       <div class="wrap hero-grid">
         <div>
-          <a class="eyebrow" href="challenges/"><b>NEW</b> 15 coding challenges that run in your browser →</a>
+          <a class="eyebrow" href="challenges/"><b>NEW</b> 30 coding challenges in your browser, plus a daily pick →</a>
           <h1>Learn to code. <em>Free</em>, in your browser, today.</h1>
           <p class="lead">Short lessons in five languages, challenges you can solve right on this page, and the best free courses on the internet, picked for beginners. No sign-up, no ads.</p>
           <div class="hero-actions">
@@ -94,7 +102,7 @@ for (let i = 1; i <= 3; i++) {
     <div class="stats wrap-full">
       <div><b>20</b><span>free courses</span></div>
       <div><b>5</b><span>languages</span></div>
-      <div><b>15</b><span>coding challenges</span></div>
+      <div><b>30</b><span>coding challenges</span></div>
       <div><b>0</b><span>sign-ups needed</span></div>
     </div>
 
@@ -130,7 +138,7 @@ for (let i = 1; i <= 3; i++) {
           <a class="feature" href="challenges/">
             <span class="ico"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v4l-2 2 2 2v4a2 2 0 0 0 2 2h2M16 4h2a2 2 0 0 1 2 2v4l2 2-2 2v4a2 2 0 0 1-2 2h-2"/><path d="M9 12l2 2 4-4"/></svg></span>
             <h3>Coding challenges</h3>
-            <p>15 beginner problems in Python or JavaScript. Write your answer, press Run, and see which tests pass. Your progress is saved on your device.</p>
+            <p>30 beginner problems in Python or JavaScript. Write your answer, press Run, and see which tests pass. Your progress is saved on your device.</p>
             <span class="go">Solve the first one →</span>
           </a>
           <a class="feature" href="quiz/">
@@ -216,9 +224,21 @@ for (let i = 1; i <= 3; i++) {
       </section>
     </div>
 
+    <div>
+      <section id="faq" class="wrap section faq" aria-labelledby="faq-h">
+        <span class="label">08 / FAQ</span>
+        <h2 id="faq-h">Questions beginners ask</h2>
+        <details><summary>Is LearnCode Hub really free?</summary><p>Yes. Every lesson, challenge, the quiz and the project ideas are free, with no account and no ads. The courses we list are free or free to audit and belong to their creators.</p></details>
+        <details><summary>Which programming language should I learn first?</summary><p>If you are unsure, start with Python: it reads almost like English. Pick JavaScript if you want to build websites, Java for Android or university courses, and C or C++ to learn how computers work or for programming contests. The 5-question quiz gives you a personal pick.</p></details>
+        <details><summary>Do I need to install anything to practise?</summary><p>No. The coding challenges run JavaScript and Python directly in your browser, on a laptop or a phone. Your solved challenges are saved on your own device.</p></details>
+        <details><summary>Can I use LearnCode Hub offline or as an app?</summary><p>Yes. Add it to your home screen (Install app in Chrome, or Share then Add to Home Screen on iPhone). Pages you have opened keep working without internet.</p></details>
+        <details><summary>How long does it take to learn the basics of coding?</summary><p>About 20 minutes a day for four to six weeks is enough for the basics: printing, variables, conditions, loops and functions. After that, build small projects and follow one full free course.</p></details>
+      </section>
+    </div>
+
     <div class="section-alt-wrap">
     <section id="about" class="wrap section" aria-labelledby="about-h">
-      <span class="label">08 / About</span>
+      <span class="label">09 / About</span>
       <div class="about">
         <img src="https://github.com/Rafee885.png?size=440" alt="Rayhan Zaman Rafee" width="220" height="220" loading="lazy">
         <div>
@@ -283,7 +303,7 @@ for (let i = 1; i <= 3; i++) {
           <a href="https://github.com/Rafee885/learncode-hub">Star on GitHub</a>
         </div>
       </div>
-      <p>© 2026 Rayhan Zaman Rafee · Made in Bangladesh</p>
+      <p>© 2026 Rafee Labs · Rayhan Zaman Rafee · Made in Bangladesh</p>
     </div>
   </footer>
 

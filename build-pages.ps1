@@ -193,6 +193,9 @@ foreach ($g in $guides) {
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;700&display=swap">
   <link rel="stylesheet" href="../styles.css">
+  <link rel="manifest" href="../manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../icon-192.png">
+  <script src="../site.js"></script>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -301,7 +304,7 @@ $others
 
 # ---------- sitemap.xml ----------
 $today = Get-Date -Format 'yyyy-MM-dd'
-$urls = @($base) + ($guides | ForEach-Object { $base + $_.slug + '/' }) + @(($base + 'challenges/'), ($base + 'quiz/'), ($base + 'projects/'))
+$urls = @($base) + ($guides | ForEach-Object { $base + $_.slug + '/' }) + @(($base + 'challenges/'), ($base + 'quiz/'), ($base + 'projects/'), ($base + 'bn/'), ($base + 'bn/quiz/'))
 $sitemap = "<?xml version=`"1.0`" encoding=`"UTF-8`"?>`n<urlset xmlns=`"http://www.sitemaps.org/schemas/sitemap/0.9`">`n" +
   (($urls | ForEach-Object { "  <url>`n    <loc>$_</loc>`n    <lastmod>$today</lastmod>`n  </url>" }) -join "`n") + "`n</urlset>`n"
 Save-Text (Join-Path $root 'sitemap.xml') $sitemap

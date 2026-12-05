@@ -110,7 +110,112 @@
       fn: { js: "fib", py: "fib" },
       starter: { js: "function fib(n) {\n  \n}", py: "def fib(n):\n    pass" },
       tests: [[[0], 0], [[1], 1], [[2], 1], [[6], 8], [[10], 55], [[30], 832040]],
-      hint: "Keep two variables, a = 0 and b = 1. Repeat n times: the new a is b, and the new b is a + b. Return a." }
+      hint: "Keep two variables, a = 0 and b = 1. Repeat n times: the new a is b, and the new b is a + b. Return a." },
+
+    { id: "square", title: "Square a number", level: "Easy",
+      prompt: "Return n multiplied by itself.",
+      fn: { js: "square", py: "square" },
+      starter: { js: "function square(n) {\n  \n}", py: "def square(n):\n    pass" },
+      tests: [[[3], 9], [[0], 0], [[-4], 16], [[12], 144]],
+      hint: "return n * n works in both languages." },
+
+    { id: "absolute", title: "Absolute value", level: "Easy",
+      prompt: "Return the distance of n from zero: negative numbers become positive, everything else stays the same. Use an if, not a built-in.",
+      fn: { js: "absolute", py: "absolute" },
+      starter: { js: "function absolute(n) {\n  \n}", py: "def absolute(n):\n    pass" },
+      tests: [[[-5], 5], [[7], 7], [[0], 0], [[-0.5], 0.5]],
+      hint: "If n is less than 0, return -n. Otherwise return n." },
+
+    { id: "power", title: "Power with a loop", level: "Easy",
+      prompt: "Return base raised to the power exp (exp is 0 or more). Use a loop instead of ** or Math.pow.",
+      fn: { js: "power", py: "power" },
+      starter: { js: "function power(base, exp) {\n  \n}", py: "def power(base, exp):\n    pass" },
+      tests: [[[2, 3], 8], [[5, 0], 1], [[3, 4], 81], [[10, 2], 100]],
+      hint: "Start with result = 1 and multiply it by base, exp times." },
+
+    { id: "leap", title: "Leap year", level: "Easy",
+      prompt: "Return true if the year is a leap year. A year is a leap year if it divides by 4, except years that divide by 100, unless they also divide by 400.",
+      fn: { js: "isLeapYear", py: "is_leap_year" },
+      starter: { js: "function isLeapYear(year) {\n  \n}", py: "def is_leap_year(year):\n    pass" },
+      tests: [[[2024], true], [[2023], false], [[1900], false], [[2000], true], [[2100], false]],
+      hint: "Check 400 first (leap), then 100 (not leap), then 4 (leap). Everything else is not a leap year." },
+
+    { id: "sumto", title: "Sum from 1 to n", level: "Easy",
+      prompt: "Return 1 + 2 + 3 + … + n. For n = 0 return 0.",
+      fn: { js: "sumTo", py: "sum_to" },
+      starter: { js: "function sumTo(n) {\n  \n}", py: "def sum_to(n):\n    pass" },
+      tests: [[[5], 15], [[1], 1], [[0], 0], [[100], 5050]],
+      hint: "Loop i from 1 to n and add each i to a running total. Bonus: the shortcut formula is n * (n + 1) / 2." },
+
+    { id: "average", title: "Average of a list", level: "Easy",
+      prompt: "Return the average (mean) of a non-empty list of numbers.",
+      fn: { js: "average", py: "average" },
+      starter: { js: "function average(nums) {\n  \n}", py: "def average(nums):\n    pass" },
+      tests: [[[[2, 4, 6]], 4], [[[5]], 5], [[[1, 2]], 1.5], [[[-3, 3, 9]], 3]],
+      hint: "Add up the numbers (like the Add up a list challenge), then divide by how many there are." },
+
+    { id: "counteven", title: "Count the even numbers", level: "Easy",
+      prompt: "Return how many numbers in the list are even.",
+      fn: { js: "countEvens", py: "count_evens" },
+      starter: { js: "function countEvens(nums) {\n  \n}", py: "def count_evens(nums):\n    pass" },
+      tests: [[[[1, 2, 3, 4]], 2], [[[1, 3, 5]], 0], [[[]], 0], [[[0, -2, 8]], 3]],
+      hint: "Keep a counter. Loop over the list and add 1 whenever n % 2 is 0." },
+
+    { id: "smallest", title: "Smallest in a list", level: "Easy",
+      prompt: "Return the smallest number in a non-empty list, using a loop.",
+      fn: { js: "smallest", py: "smallest" },
+      starter: { js: "function smallest(nums) {\n  \n}", py: "def smallest(nums):\n    pass" },
+      tests: [[[[3, 9, 2]], 2], [[[-5, -1, -9]], -9], [[[7]], 7], [[[4, 4, 1, 1]], 1]],
+      hint: "The same idea as Largest in a list, but replace your best guess when you see something smaller." },
+
+    { id: "countchar", title: "Count a letter", level: "Medium",
+      prompt: "Return how many times the character ch appears in text. Upper and lower case count as different.",
+      fn: { js: "countChar", py: "count_char" },
+      starter: { js: "function countChar(text, ch) {\n  \n}", py: "def count_char(text, ch):\n    pass" },
+      tests: [[["banana", "a"], 3], [["hello", "l"], 2], [["Apple", "a"], 0], [["", "x"], 0]],
+      hint: "Loop over each character and add 1 to a counter when it equals ch." },
+
+    { id: "sumdigits", title: "Sum of digits", level: "Medium",
+      prompt: "Return the sum of the digits of a whole number that is 0 or more. 1234 gives 1 + 2 + 3 + 4 = 10.",
+      fn: { js: "sumDigits", py: "sum_digits" },
+      starter: { js: "function sumDigits(n) {\n  \n}", py: "def sum_digits(n):\n    pass" },
+      tests: [[[1234], 10], [[0], 0], [[9], 9], [[505], 10], [[99999], 45]],
+      hint: "n % 10 gives the last digit. Remove it with Math.floor(n / 10) in JavaScript or n // 10 in Python. Repeat while n > 0." },
+
+    { id: "nospaces", title: "Remove the spaces", level: "Medium",
+      prompt: "Return the text with every space removed.",
+      fn: { js: "removeSpaces", py: "remove_spaces" },
+      starter: { js: "function removeSpaces(text) {\n  \n}", py: "def remove_spaces(text):\n    pass" },
+      tests: [[["a b c"], "abc"], [["  hi  there "], "hithere"], [["none"], "none"], [[""], ""]],
+      hint: "Build a new string and add only the characters that are not \" \". Or use replaceAll in JavaScript, replace in Python." },
+
+    { id: "capitalize", title: "Capitalize each word", level: "Medium",
+      prompt: "Return the sentence with the first letter of every word in upper case. Words are separated by single spaces.",
+      fn: { js: "capitalize", py: "capitalize" },
+      starter: { js: "function capitalize(sentence) {\n  \n}", py: "def capitalize(sentence):\n    pass" },
+      tests: [[["hello world"], "Hello World"], [["learn to code"], "Learn To Code"], [["a"], "A"], [[""], ""]],
+      hint: "Split on \" \", upper-case the first character of each word and add the rest, then join with \" \" again." },
+
+    { id: "longest", title: "Longest word", level: "Medium",
+      prompt: "Return the longest word in the sentence. If two words are equally long, return the first one.",
+      fn: { js: "longestWord", py: "longest_word" },
+      starter: { js: "function longestWord(sentence) {\n  \n}", py: "def longest_word(sentence):\n    pass" },
+      tests: [[["I love programming"], "programming"], [["cat dog"], "cat"], [["one"], "one"], [["a bb ccc dd"], "ccc"]],
+      hint: "Split the sentence into words and keep the best one. Only replace it when a word is strictly longer." },
+
+    { id: "table", title: "Times table row", level: "Medium",
+      prompt: "Return a list of n × 1, n × 2, … up to n × 10.",
+      fn: { js: "timesTable", py: "times_table" },
+      starter: { js: "function timesTable(n) {\n  const row = [];\n  \n  return row;\n}", py: "def times_table(n):\n    row = []\n    \n    return row" },
+      tests: [[[2], [2, 4, 6, 8, 10, 12, 14, 16, 18, 20]], [[5], [5, 10, 15, 20, 25, 30, 35, 40, 45, 50]], [[0], [0, 0, 0, 0, 0, 0, 0, 0, 0, 0]]],
+      hint: "Loop i from 1 to 10 and push (JavaScript) or append (Python) n * i to the list." },
+
+    { id: "prime", title: "Prime check", level: "Hard",
+      prompt: "Return true if n is a prime number: a whole number above 1 that divides only by 1 and itself.",
+      fn: { js: "isPrime", py: "is_prime" },
+      starter: { js: "function isPrime(n) {\n  \n}", py: "def is_prime(n):\n    pass" },
+      tests: [[[2], true], [[7], true], [[1], false], [[9], false], [[29], true], [[0], false], [[97], true], [[100], false]],
+      hint: "Numbers below 2 are not prime. Then try every d from 2 while d * d <= n: if n % d is 0, it is not prime." }
   ];
 
   const LANGS = { js: "JavaScript", py: "Python" };
@@ -258,6 +363,15 @@
   code.addEventListener("blur", saveDraft);
   window.addEventListener("beforeunload", saveDraft);
 
+  // Daily challenge: the same pick for everyone on a given day, changes at midnight local time.
+  const today = new Date();
+  const dayNum = Math.floor((Date.UTC(today.getFullYear(), today.getMonth(), today.getDate())) / 86400000);
+  const dailyIdx = dayNum % CHALLENGES.length;
+  const dailyBtn = el("button", "btn daily");
+  dailyBtn.type = "button";
+  dailyBtn.append(el("span", null, "★ Today's challenge:"), el("b", null, CHALLENGES[dailyIdx].title));
+  dailyBtn.addEventListener("click", () => open(dailyIdx, true));
+  $("ch-progress-text").before(dailyBtn);
   const fromHash = CHALLENGES.findIndex(c => "#" + c.id === location.hash);
   current = fromHash >= 0 ? fromHash : 0;
   setLang(lang);
